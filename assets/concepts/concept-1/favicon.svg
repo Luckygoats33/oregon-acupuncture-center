@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="c1MarkTitle">
+  <title id="c1MarkTitle">Clinical Node emblem</title>
+  <rect width="128" height="128" rx="30" fill="#16324F"/>
+  <rect x="8.5" y="8.5" width="111" height="111" rx="23.5" fill="none" stroke="#9BB5A6" stroke-width="1.05" opacity=".55"/>
+  <circle cx="49.2" cy="64" r="26.4" fill="none" stroke="#F4F7F8" stroke-width="1.65"/>
+  <circle cx="78.8" cy="64" r="26.4" fill="none" stroke="#9BB5A6" stroke-width="1.65"/>
+  <path d="M64 41.05c6.35 5.35 10.35 13.35 10.35 22.95S70.35 81.6 64 86.95c-6.35-5.35-10.35-13.35-10.35-22.95S57.65 46.4 64 41.05Z" fill="#9BB5A6" opacity=".26"/>
+  <rect x="61.15" y="22.4" width="5.7" height="9.2" rx="1.5" fill="#F4F7F8"/>
+  <path d="M64 31.2v62.4" fill="none" stroke="#F4F7F8" stroke-width="1.45" stroke-linecap="round"/>
+  <path d="M64 104.6 61.55 96.4h4.9Z" fill="#F4F7F8"/>
+  <circle cx="64" cy="64" r="4.35" fill="#16324F" stroke="#F4F7F8" stroke-width="1.4"/>
+  <circle cx="64" cy="64" r="1.6" fill="#9BB5A6"/>
+</svg>

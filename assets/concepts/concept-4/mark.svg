@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="c4MarkTitle">
+  <title id="c4MarkTitle">Twin Current emblem</title>
+  <circle cx="64" cy="64" r="62" fill="#3C2348"/>
+  <circle cx="64" cy="64" r="54.6" fill="none" stroke="#E8DCC8" stroke-width=".85" opacity=".3"/>
+  <g fill="#E8DCC8">
+    <circle cx="64" cy="15.4" r="1.35"/>
+    <circle cx="110.2" cy="49.2" r="1.35"/>
+    <circle cx="92.6" cy="103.1" r="1.35"/>
+    <circle cx="35.4" cy="103.1" r="1.35"/>
+    <circle cx="17.8" cy="49.2" r="1.35"/>
+  </g>
+  <path d="M30.2 58.4
+           C38.6 46.8 50.4 42.6 61.8 47.2
+           C72.4 51.4 80.6 50.2 90.4 42.8
+           C94.6 39.6 98.2 38.8 101.4 40.2"
+        fill="none" stroke="#E8DCC8" stroke-width="5.6" stroke-linecap="round"/>
+  <path d="M26.6 78.6
+           C34.8 86.4 45.2 88.6 55.4 84.2
+           C66.2 79.6 74.8 80.4 84.6 87.2
+           C90.2 91.1 95.4 91.6 100.6 88.8"
+        fill="none" stroke="#C4A574" stroke-width="5.6" stroke-linecap="round"/>
+  <circle cx="63.6" cy="66.2" r="2.7" fill="#E8DCC8"/>
+</svg>

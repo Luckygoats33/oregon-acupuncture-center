@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="c3MarkTitle">
+  <title id="c3MarkTitle">Ginkgo Folio emblem</title>
+  <rect width="128" height="128" rx="28" fill="#F7F3E8"/>
+  <circle cx="64" cy="61" r="52" fill="none" stroke="#2C3826" stroke-width="1" opacity=".2"/>
+  <path d="M64 113.2V84.8" fill="none" stroke="#2C3826" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M64 84.6
+           C57.4 83.2 49.2 80.2 41.6 74.8
+           C32.2 68.2 25.6 58.6 24.4 48.4
+           C23.4 39.6 27.2 32.2 34.6 28.4
+           C40.6 25.2 47.8 25.4 53.4 28.6
+           C56.2 24.8 59.6 22.2 64 21.2
+           C68.4 22.2 71.8 24.8 74.6 28.6
+           C80.2 25.4 87.4 25.2 93.4 28.4
+           C100.8 32.2 104.6 39.6 103.6 48.4
+           C102.4 58.6 95.8 68.2 86.4 74.8
+           C78.8 80.2 70.6 83.2 64 84.6Z"
+        fill="#2C3826" fill-opacity=".055" stroke="#2C3826" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M64 22.4c-2.2 3.4-3.4 7.2-3.2 11.2 1.4-1.6 2.4-2.2 3.2-2.2s1.8.6 3.2 2.2c.2-4-1-7.8-3.2-11.2Z" fill="#F7F3E8" stroke="#2C3826" stroke-width="1.15" stroke-linejoin="round"/>
+  <g fill="none" stroke="#2C3826" stroke-width=".95" stroke-linecap="round">
+    <path d="M64 82.4C57.8 68.2 48.6 52.4 38.2 34.8"/>
+    <path d="M64 82.4C53.6 70.6 41.2 57.2 30.4 44.2"/>
+    <path d="M64 82.4C55.4 72.8 44.8 63.2 32.6 52.6"/>
+    <path d="M64 82.4C70.2 68.2 79.4 52.4 89.8 34.8"/>
+    <path d="M64 82.4C74.4 70.6 86.8 57.2 97.6 44.2"/>
+    <path d="M64 82.4C72.6 72.8 83.2 63.2 95.4 52.6"/>
+    <path d="M64 81.8V36.2"/>
+  </g>
+  <circle cx="64" cy="85.2" r="1.6" fill="#8A6A2F"/>
+</svg>
